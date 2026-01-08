@@ -1,0 +1,51 @@
+init mem 3000
+init cache 256 32
+
+set allocator first
+malloc 500
+malloc 400
+malloc 300
+malloc 200
+
+free 2
+free 4
+
+dump
+memstats
+
+access 0
+access 32
+access 64
+access 96
+access 0
+access 32
+
+cachestats
+
+set allocator best
+malloc 150
+malloc 180
+
+dump
+memstats
+
+access 128
+access 160
+access 128
+access 192
+access 224
+
+cachestats
+
+set allocator worst
+malloc 600
+
+dump
+memstats
+
+access 512
+access 544
+access 576
+access 608
+
+cachestats

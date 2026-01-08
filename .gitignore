@@ -1,0 +1,13 @@
+# executables
+simulator.exe
+
+# object files
+*.o
+
+# temp files
+*.log
+*.tmp
+
+# system files
+.DS_Store
+Thumbs.db
